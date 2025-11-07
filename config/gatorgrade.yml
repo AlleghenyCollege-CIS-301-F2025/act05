@@ -1,0 +1,60 @@
+# --> Check the source code files for various characteristics
+- ./src/penguin_database_builder.R:
+  - description: Ensure that ./src/penguin_database_builder.R file exists 
+    check: ConfirmFileExists
+  - description: Add your name to ./src/penguin_database_builder.R, then delete the 'Add your name here' placeholder 
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+  - description: Ensure no TODO items remain in the ./src/penguin_database_builder.R
+    check: MatchFileFragment
+    options:
+      fragment: "TODO"
+      count: 0
+      exact: true
+
+- ./src/penguin_statistical_analysis.R:
+  - description: Ensure that ./src/penguin_statistical_analysis.R file exists
+    check: ConfirmFileExists
+  - description: Add your name to ./src/penguin_statistical_analysis.R, then delete the 'Add your name here' placeholder 
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+  - description: Ensure no TODO items remain in the ./src/penguin_statistical_analysis.R
+    check: MatchFileFragment
+    options:
+      fragment: "TODO"
+      count: 0
+      exact: true
+
+
+
+# --> check the technical writing for various characteristics
+- writing/reflection.md:
+  - description: Ensure that writing/reflection.md file exists
+    check: ConfirmFileExists
+  - description: Add your name to writing/reflection.md, then delete the 'Add your name here' placeholder 
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+  - description: Ensure no TODO items remain in the reflection
+    check: MatchFileFragment
+    options:
+      fragment: "TODO"
+      count: 0
+      exact: true
+
+
+
+
+# count number of commits in the GitHub repository
+- description: Have at least a specific minimum number of commits (3) in repository
+  check: CountCommits
+  options:
+    count: 3
