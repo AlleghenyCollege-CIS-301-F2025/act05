@@ -103,8 +103,11 @@ print(paste("📏 Dataset dimensions:", nrow(penguins), "rows ×", ncol(penguins
 
 # Create database connection (this creates the file if it doesn't exist)
 
-# dp_path <- dirname(file.choose()) # Uncomment this line to use file chooser for path selection
-#db_path <- "/../data/penguins_research.db"
+# dp_path <- dirname(file.choose()) # Uncomment this line to use file chooser for Path selection
+# dp_path <- file.choose() # Uncomment this line to use file chooser for File selection, if you are providing a filename to the path.
+
+# hard coded path to an existing data folder and file.
+# db_path <- "/../data/penguins_research.db"
 
 con <- dbConnect(RSQLite::SQLite(), db_path)
 
