@@ -1,5 +1,5 @@
 # Tutorial_02: Statistical Analysis of Penguin Data
-# Name: Add Your Name Here
+# Name: obc
 
 rm(list = ls()) # clear out the variables from memory to make a clean execution of the code.
 
@@ -9,4 +9,4 @@ graphics.off() # clear out all plots from previous work.
 cat("\014") # clear the console
 
 ###################################################
-# Add your code: TODO
+# Add your code: TO-DO
